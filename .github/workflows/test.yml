@@ -3,6 +3,8 @@ name: Log Generator Workflow
 on:
   pull_request:
   workflow_dispatch:
+  push:
+    branches: [ main ]
 
 jobs:
   generate-logs:
